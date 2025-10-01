@@ -1,0 +1,6 @@
+@AzureRestAPI_HostAddress = http://localhost:5036
+
+GET {{AzureRestAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
